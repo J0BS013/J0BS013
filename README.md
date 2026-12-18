@@ -10,11 +10,11 @@ I build analytical systems that connect reliable data, explicit metric definitio
 
 ## Selected work
 
-- **[Commerce Discovery Lab](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
-  Synthetic product discovery lab with BM25, inverted indexes, graph recommendations, offline relevance evaluation, measured benchmarks, DuckDB analytics and a user-randomized A/B simulation. Validated by 76 tests on Linux and Windows; the demo runs locally with Docker Compose.
-
 - **[Thin-File Credit Decision Engine](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
   Synthetic credit decision system with point-in-time features, temporal validation, default, fraud and take-up models, expected-value policy optimization and champion/challenger backtesting.
+
+- **[Commerce Discovery Lab](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
+  Synthetic product discovery lab with BM25, inverted indexes, graph recommendations, offline relevance evaluation, measured benchmarks, DuckDB analytics and a user-randomized A/B simulation. Validated by 76 tests on Linux and Windows; the demo runs locally with Docker Compose.
 
 - **[Subscription Analytics with dbt + DuckDB](https://github.com/J0BS013/subscription-analytics-dbt)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/subscription-analytics-dbt/) · **[Live demo →](https://subscription-analytics-dbt.streamlit.app/)**<br>
   Production-style subscription analytics pipeline with typed staging, MRR bridge, NRR, fixed-denominator cohort retention, SCD Type 2 snapshots, automated data-quality tests and GitHub Actions CI.

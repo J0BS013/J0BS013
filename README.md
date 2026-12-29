@@ -10,6 +10,9 @@ I build analytical systems that connect reliable data, explicit metric definitio
 
 ## Selected work
 
+- **[Monetization Strategy Lab](https://j0bs013.github.io/joabe-santos-portfolio/work/monetization-strategy-lab/)**<br>
+  Subscription pricing case study covering collection drivers, forecast evaluation and renewal experiment design.
+
 - **[Thin-File Credit Decision Engine](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
   Synthetic credit decision system with point-in-time features, temporal validation, default, fraud and take-up models, expected-value policy optimization and champion/challenger backtesting.
 

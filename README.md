@@ -11,28 +11,28 @@ I build analytical systems that connect reliable data, explicit metric definitio
 ## Selected work
 
 - **[Subscription Pricing & Payment Forecasting](https://github.com/J0BS013/monetization-strategy-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/monetization-strategy-lab/)<br>
-  Subscription pricing case study covering collection drivers, forecast evaluation and renewal experiment design.
+  Explains why subscription payments change by separating price, volume and mix, backtests weekly forecasts, and designs an experiment to evaluate a renewal offer.
 
 - **[Credit Risk Modeling & Decision Policy](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
-  Synthetic credit decision system with point-in-time features, temporal validation, default, fraud and take-up models, expected-value policy optimization and champion/challenger backtesting.
+  Uses calibrated risk models and expected value to decide whom to approve, how much to lend and when to verify applicants with limited credit history in a simulated portfolio.
 
 - **[Recurring Revenue & Retention Analytics](https://github.com/J0BS013/subscription-analytics-dbt)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/subscription-analytics-dbt/) · **[Live demo →](https://subscription-analytics-dbt.streamlit.app/)**<br>
-  Production-style subscription analytics pipeline with typed staging, MRR bridge, NRR, fixed-denominator cohort retention, SCD Type 2 snapshots, automated data-quality tests and GitHub Actions CI.
+  Builds dbt models that explain changes in monthly recurring revenue and track how well each customer cohort retains revenue over time.
 
 - **[Promotion Analytics & Experiment Design](https://github.com/J0BS013/starbucks-promo-effectiveness-analysis)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/starbucks-promo-effectiveness-analysis/)<br>
-  Customer-offer attribution analysis with temporal eligibility rules, controlled exposure logic and causal framing.
+  Links Starbucks purchases to offer exposures and designs a controlled experiment to test whether promotions generate incremental margin.
 
 - **[Search Relevance & A/B Testing](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
-  Synthetic product discovery lab with BM25, inverted indexes, graph recommendations, offline relevance evaluation, measured benchmarks, DuckDB analytics and a user-randomized A/B simulation.
+  Evaluates whether shoppers can find more relevant products using offline search metrics and a simulated A/B test.
 
 - **[Event Pipelines & Funnel Analytics](https://github.com/J0BS013/marketplace-event-lakehouse)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/marketplace-event-lakehouse/)<br>
-  Replay-safe marketplace event pipeline with PySpark, Delta Lake and Prefect, including quarantine, SCD Type 2 dimensions, sequence-aware funnels, revenue reconciliation, observability and measured benchmarks.
+  Builds a PySpark pipeline that handles late and duplicate events so marketplace teams can trust conversion funnels and revenue reports.
 
 - **[Customer Segmentation & Campaign Strategy](https://github.com/J0BS013/retailer-segmentation-rfm-clustering)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/retailer-segmentation-rfm-clustering/)<br>
-  Reproducible customer segmentation pipeline using RFM metrics, clustering and automated tests.
+  Segments retail customers by purchase behavior and prioritizes retention and reactivation campaigns by expected return after contact costs.
 
 - **[API Ingestion & Data Reliability](https://github.com/J0BS013/hevy-workout-etl-pipeline)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/hevy-workout-etl-pipeline/) · **[Live demo →](https://hevy-workout-dashboard-j0bs013.streamlit.app/)**<br>
-  Reliable API ingestion pipeline with retries, timeouts, fail-fast behavior and atomic Parquet outputs.
+  Builds an API ingestion pipeline that keeps the last complete workout history available when a dashboard refresh fails.
 
 ---
 

@@ -16,17 +16,17 @@ I build analytical systems that connect reliable data, explicit metric definitio
 - **[Thin-File Credit Decision Engine](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
   Synthetic credit decision system with point-in-time features, temporal validation, default, fraud and take-up models, expected-value policy optimization and champion/challenger backtesting.
 
-- **[Commerce Discovery Lab](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
-  Synthetic product discovery lab with BM25, inverted indexes, graph recommendations, offline relevance evaluation, measured benchmarks, DuckDB analytics and a user-randomized A/B simulation. Validated by 76 tests on Linux and Windows; the demo runs locally with Docker Compose.
-
 - **[Subscription Analytics with dbt + DuckDB](https://github.com/J0BS013/subscription-analytics-dbt)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/subscription-analytics-dbt/) · **[Live demo →](https://subscription-analytics-dbt.streamlit.app/)**<br>
   Production-style subscription analytics pipeline with typed staging, MRR bridge, NRR, fixed-denominator cohort retention, SCD Type 2 snapshots, automated data-quality tests and GitHub Actions CI.
 
-- **[Marketplace Event Lakehouse](https://github.com/J0BS013/marketplace-event-lakehouse)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/marketplace-event-lakehouse/)<br>
-  Replay-safe marketplace event pipeline with PySpark, Delta Lake and Prefect, including quarantine, SCD Type 2 dimensions, sequence-aware funnels, revenue reconciliation, observability and measured benchmarks.
-
 - **[Starbucks Promo Effectiveness Analysis](https://github.com/J0BS013/starbucks-promo-effectiveness-analysis)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/starbucks-promo-effectiveness-analysis/)<br>
   Customer-offer attribution analysis with temporal eligibility rules, controlled exposure logic and causal framing.
+
+- **[Commerce Discovery Lab](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
+  Synthetic product discovery lab with BM25, inverted indexes, graph recommendations, offline relevance evaluation, measured benchmarks, DuckDB analytics and a user-randomized A/B simulation.
+
+- **[Marketplace Event Lakehouse](https://github.com/J0BS013/marketplace-event-lakehouse)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/marketplace-event-lakehouse/)<br>
+  Replay-safe marketplace event pipeline with PySpark, Delta Lake and Prefect, including quarantine, SCD Type 2 dimensions, sequence-aware funnels, revenue reconciliation, observability and measured benchmarks.
 
 - **[Retailer Segmentation: RFM & Clustering](https://github.com/J0BS013/retailer-segmentation-rfm-clustering)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/retailer-segmentation-rfm-clustering/)<br>
   Reproducible customer segmentation pipeline using RFM metrics, clustering and automated tests.

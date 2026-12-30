@@ -14,10 +14,12 @@ I build analytical systems that connect reliable data, explicit metric definitio
   Explains why subscription payments change by separating price, volume and mix, backtests weekly forecasts, and designs an experiment to evaluate a renewal offer.
 
 - **[Credit Risk Modeling & Decision Policy](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
-  Uses calibrated risk models and expected value to decide whom to approve, how much to lend and when to verify applicants with limited credit history in a simulated portfolio.
+  Uses calibrated risk models and expected value to decide whom to approve, how much to lend and when to verify applicants with limited credit history in a simulated portfolio.<br>
+  *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
 - **[Recurring Revenue & Retention Analytics](https://github.com/J0BS013/subscription-analytics-dbt)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/subscription-analytics-dbt/) · **[Live demo →](https://subscription-analytics-dbt.streamlit.app/)**<br>
-  Builds dbt models that explain changes in monthly recurring revenue and track how well each customer cohort retains revenue over time.
+  Builds dbt models that explain changes in monthly recurring revenue and track how well each customer cohort retains revenue over time.<br>
+  *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
 - **[Promotion Analytics & Experiment Design](https://github.com/J0BS013/starbucks-promo-effectiveness-analysis)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/starbucks-promo-effectiveness-analysis/)<br>
   Links Starbucks purchases to offer exposures and designs a controlled experiment to test whether promotions generate incremental margin.
@@ -32,7 +34,8 @@ I build analytical systems that connect reliable data, explicit metric definitio
   Segments retail customers by purchase behavior and prioritizes retention and reactivation campaigns by expected return after contact costs.
 
 - **[API Ingestion & Data Reliability](https://github.com/J0BS013/hevy-workout-etl-pipeline)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/hevy-workout-etl-pipeline/) · **[Live demo →](https://hevy-workout-dashboard-j0bs013.streamlit.app/)**<br>
-  Builds an API ingestion pipeline that keeps the last complete workout history available when a dashboard refresh fails.
+  Builds an API ingestion pipeline that keeps the last complete workout history available when a dashboard refresh fails.<br>
+  *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
 ---
 

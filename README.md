@@ -13,21 +13,21 @@ I build analytical systems that connect reliable data, explicit metric definitio
 - **[Subscription Pricing & Payment Forecasting](https://github.com/J0BS013/monetization-strategy-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/monetization-strategy-lab/)<br>
   Explains why subscription payments change by separating price, volume and mix, backtests weekly forecasts, and designs an experiment to evaluate a renewal offer.
 
-- **[Credit Risk Modeling & Decision Policy](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
+- **[Credit Risk Modeling & Expected-Value Lending Decisions](https://github.com/J0BS013/thin-file-credit-decision-engine)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/) · **[Live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
   Uses calibrated risk models and expected value to decide whom to approve, how much to lend and when to verify applicants with limited credit history in a simulated portfolio.<br>
   *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
-- **[Recurring Revenue & Retention Analytics](https://github.com/J0BS013/subscription-analytics-dbt)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/subscription-analytics-dbt/) · **[Live demo →](https://subscription-analytics-dbt.streamlit.app/)**<br>
+- **[Recurring Revenue & Cohort Retention with dbt](https://github.com/J0BS013/subscription-analytics-dbt)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/subscription-analytics-dbt/) · **[Live demo →](https://subscription-analytics-dbt.streamlit.app/)**<br>
   Builds dbt models that explain changes in monthly recurring revenue and track how well each customer cohort retains revenue over time.<br>
   *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
 - **[Promotion Analytics & Experiment Design](https://github.com/J0BS013/starbucks-promo-effectiveness-analysis)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/starbucks-promo-effectiveness-analysis/)<br>
   Links Starbucks purchases to offer exposures and designs a controlled experiment to test whether promotions generate incremental margin.
 
-- **[Search Relevance & A/B Testing](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
+- **[Search Relevance, Recommendations & A/B Testing](https://github.com/J0BS013/commerce-discovery-lab)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/commerce-discovery-lab/)<br>
   Evaluates whether shoppers can find more relevant products using offline search metrics and a simulated A/B test.
 
-- **[Event Pipelines & Funnel Analytics](https://github.com/J0BS013/marketplace-event-lakehouse)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/marketplace-event-lakehouse/)<br>
+- **[PySpark Event Pipelines & Conversion Funnels](https://github.com/J0BS013/marketplace-event-lakehouse)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/marketplace-event-lakehouse/)<br>
   Builds a PySpark pipeline that handles late and duplicate events so marketplace teams can trust conversion funnels and revenue reports.
 
 - **[Customer Segmentation & Campaign Strategy](https://github.com/J0BS013/retailer-segmentation-rfm-clustering)** · [Case study](https://j0bs013.github.io/joabe-santos-portfolio/work/retailer-segmentation-rfm-clustering/)<br>
